@@ -1,0 +1,319 @@
+/*==========================================
+    RESET & VARIABLES
+==========================================*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --violet: #5c3e5e;
+    --or: #c6a15b;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #fcfaf7;
+    color: #1e1e1e;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    width: 100%;
+    padding: 20px;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+/*==========================================
+    PAGE ACCUEIL
+==========================================*/
+.accueil {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: #fcfaf7;
+}
+
+.accueil-content {
+    width: 100%;
+    text-align: center;
+}
+
+/* Photo unique avec alliances */
+.photo-unique {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 30px;
+    background: linear-gradient(145deg, #f8f4f0, #ffffff);
+    border: 2px solid var(--or);
+    border-radius: 40px 0 40px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 30px -10px rgba(92, 62, 94, 0.2);
+}
+
+.alliances {
+    position: relative;
+    width: 100px;
+    height: 100px;
+}
+
+.alliances i {
+    position: absolute;
+    font-size: 70px;
+    color: var(--or);
+}
+
+.alliances i:first-child {
+    left: 0;
+    top: 0;
+    transform: rotate(-20deg);
+}
+
+.alliances i:last-child {
+    right: 0;
+    bottom: 0;
+    transform: rotate(20deg) scaleX(-1);
+}
+
+/* Textes */
+.noms {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: var(--violet);
+    line-height: 1.1;
+    margin-bottom: 8px;
+}
+
+.date {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--or);
+    margin-bottom: 25px;
+}
+
+.message {
+    font-size: 17px;
+    color: #444;
+    font-weight: 300;
+    margin: 25px 0 35px;
+    padding: 0 10px;
+    font-style: italic;
+}
+
+/* Bouton */
+.btn {
+    display: inline-block;
+    background: transparent;
+    color: var(--violet);
+    text-decoration: none;
+    padding: 14px 40px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: 1.5px solid var(--violet);
+    margin-bottom: 35px;
+    font-weight: 500;
+    transition: 0.2s;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+}
+
+.btn:active {
+    background: var(--violet);
+    color: white;
+}
+
+.menu-digital-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 11px;
+    color: #aaa;
+}
+
+.menu-digital-info i {
+    color: var(--or);
+    font-size: 14px;
+}
+
+/*==========================================
+    PAGE MENU
+==========================================*/
+.menu {
+    min-height: 100vh;
+    background: white;
+    padding: 30px 0;
+    display: none;
+}
+
+.menu-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.menu-header .noms {
+    font-size: 34px;
+    margin-bottom: 5px;
+}
+
+.menu-header .date {
+    margin-bottom: 10px;
+}
+
+.menu-header small {
+    color: #999;
+    font-size: 12px;
+}
+
+.section-titre {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: var(--violet);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Items menu */
+.menu-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    align-items: center;
+}
+
+.item-img {
+    width: 75px;
+    height: 75px;
+    flex-shrink: 0;
+    background: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.item-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.item-text {
+    flex: 1;
+}
+
+.item-text h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--violet);
+    margin-bottom: 4px;
+}
+
+.item-text p {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* Boissons */
+.boissons {
+    background: #faf8f5;
+    padding: 20px;
+    margin: 30px 0;
+    border-radius: 8px;
+}
+
+.boisson {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px dashed #e0d8d0;
+}
+
+.boisson:last-child {
+    border-bottom: none;
+}
+
+.boisson i {
+    color: var(--violet);
+    width: 20px;
+    font-size: 16px;
+}
+
+.boisson span {
+    font-size: 14px;
+    color: #444;
+}
+
+.boisson strong {
+    color: var(--violet);
+    font-weight: 600;
+}
+
+/* Footer */
+.menu-footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #f0e8e0;
+}
+
+.retour {
+    color: #999;
+    text-decoration: none;
+    font-size: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    font-family: 'Inter', sans-serif;
+}
+
+.retour i {
+    font-size: 11px;
+}
+
+/*==========================================
+    CLASSES UTILITAIRES
+==========================================*/
+.hidden {
+    display: none !important;
+}
+
+/*==========================================
+    RESPONSIVE (pour très petits écrans)
+==========================================*/
+@media (max-width: 380px) {
+    .photo-unique {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .alliances i {
+        font-size: 60px;
+    }
+    
+    .noms {
+        font-size: 32px;
+    }
+    
+    .menu-item {
+        gap: 10px;
+    }
+    
+    .item-img {
+        width: 65px;
+        height: 65px;
+    }
+}
